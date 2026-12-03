@@ -1,0 +1,31 @@
+/* Tablet */
+@media (max-width: 991px) {
+  .headerMiddleInner { flex-wrap: wrap; }
+  .searchBox { order: 3; max-width: 100%; }
+  .mainMenu { display: none; }
+  .featuresInner { grid-template-columns: repeat(2, 1fr); }
+  .productGrid { grid-template-columns: repeat(3, 1fr); }
+  .featuredGrid { grid-template-columns: repeat(3, 1fr); }
+  .heroInner { flex-direction: column-reverse; padding: 30px 40px; text-align: center; }
+  .heroText h1 { font-size: 38px; }
+  .heroDots { display: none; }
+  .dealLeft, .dealRight { display: none; }
+  .dealInner { justify-content: center; padding: 40px 0; }
+}
+/* Mobile */
+@media (max-width: 575px) {
+  .headerTopInner { justify-content: center; }
+  .location { display: none; }
+  .headerBottomInner .phone { display: none; }
+  .featuresInner { grid-template-columns: 1fr; }
+  .productGrid { grid-template-columns: repeat(2, 1fr); }
+  .featuredGrid { grid-template-columns: repeat(2, 1fr); }
+  .secTitle { font-size: 24px; }
+  .heroInner { padding: 20px; }
+  .heroText h1 { font-size: 30px; }
+  .heroArrow { display: none; }
+  .timer div { width: 52px; }
+  .dealText h2 { font-size: 22px; }
+  .videoBox { height: 280px; }
+  .footerBottom { justify-content: center; text-align: center; }
+}

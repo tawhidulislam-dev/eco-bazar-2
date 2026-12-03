@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECO-BAZAR</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/shop.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+<!--  HEADER PART START -->
+<header>
+    <div class="headerTop">
+        <div class="container">
+            <div class="headerTopInner">
+                <p class="location">
+                    <i class="bi bi-geo-alt"></i>
+                    Store Location: Lincoln- 344, Illinois, Chicago, USA
+                </p>
+                <div class="headerTopRight">
+                    <a href="#">Eng <i class="bi bi-chevron-down"></i></a>
+                    <a href="#">USD <i class="bi bi-chevron-down"></i></a>
+                    <span class="divider"></span>
+                    <a href="#">Sign In</a> / <a href="#">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="headerMiddle">
+        <div class="container">
+            <div class="headerMiddleInner">
+                <a href="index.html" class="logo">
+                    <span class="logoIcon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 29V17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none" />
+                            <path d="M16 19C8 19 3.5 14 3.5 7 11 7 16 10.5 16 19z" />
+                            <path d="M16 15C16 8 20.5 4 29 4c0 7-4.5 12-13 11z" />
+                        </svg>
+                    </span>
+                    <span class="logoText">Ecobazar</span>
+                </a>
+
+                <div class="searchBox">
+                    <i class="bi bi-search"></i>
+                    <input type="text" placeholder="Search">
+                    <button type="button">Search</button>
+                </div>
+
+                <div class="headerActions">
+                    <a href="#" class="wishlist"><i class="bi bi-heart"></i></a>
+                    <span class="divider"></span>
+                    <a href="#" class="cart">
+                        <span class="cartIcon">
+                            <i class="bi bi-bag"></i>
+                            <em class="cartCount">0</em>
+                        </span>
+                        <span class="cartText">
+                            <small>Shopping cart:</small>
+                            <strong class="cartTotal">$0.00</strong>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="headerBottom">
+        <div class="container">
+            <div class="headerBottomInner">
+                <div class="bottomLeft">
+                    <button type="button" class="allCategories">
+                        <i class="bi bi-list"></i>
+                        All Categories
+                        <i class="bi bi-chevron-down"></i>
+                    </button>
+                    <ul class="mainMenu">
+                        <li><a href="index.html" class="active">Home <i class="bi bi-chevron-down"></i></a></li>
+                        <li><a href="shop.html">Shop <i class="bi bi-chevron-down"></i></a></li>
+                        <li><a href="#">Pages <i class="bi bi-chevron-down"></i></a></li>
+                        <li><a href="#">Blog <i class="bi bi-chevron-down"></i></a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <a href="tel:2195550114" class="phone">
+                    <i class="bi bi-telephone"></i> (219) 555-0114
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+<!--  HEADER PART END -->
+
+
+<!-- MAIN PART START -->
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="heroInner">
+                <button class="heroArrow" id="heroPrev"><i class="bi bi-arrow-left"></i></button>
+                <div class="heroText">
+                    <small>WELCOME TO SHOPERY</small>
+                    <h1 id="heroTitle">Fresh &amp; Healthy <br>Organic Food</h1>
+                    <p>Free shipping on all your order, we deliver, you enjoy</p>
+                    <a href="shop.html" class="btnGreen">Shop now <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="heroImg">
+                    <img src="./assets/images/hero.png" id="heroImage" alt="Vegetables">
+                    <span class="offBadge"><b>70%</b> OFF</span>
+                </div>
+                <button class="heroArrow" id="heroNext"><i class="bi bi-arrow-right"></i></button>
+                <div class="heroDots">
+                    <span class="dot"></span><span class="dot active"></span><span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div class="container">
+            <div class="featuresInner">
+                <div class="featureBox active">
+                    <span class="fIcon"><i class="bi bi-truck"></i></span>
+                    <div><h6>Free Shipping</h6><p>Free shipping with discount</p></div>
+                </div>
+                <div class="featureBox">
+                    <span class="fIcon"><i class="bi bi-headset"></i></span>
+                    <div><h6>Great Support 24/7</h6><p>Instant access to Contact</p></div>
+                </div>
+                <div class="featureBox">
+                    <span class="fIcon"><i class="bi bi-bag-check"></i></span>
+                    <div><h6>100% Sucure Payment</h6><p>We ensure your money is save</p></div>
+                </div>
+                <div class="featureBox">
+                    <span class="fIcon"><i class="bi bi-box-seam"></i></span>
+                    <div><h6>Money-Back Guarantee</h6><p>30 days money back guarantee</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+        <div class="container">
+            <h2 class="secTitle">Introducing Our Products</h2>
+            <ul class="tabs">
+                <li class="tabBtn active" data-filter="all">All</li>
+                <li class="tabBtn" data-filter="vegetable">Vegetable</li>
+                <li class="tabBtn" data-filter="fruit">Fruit</li>
+                <li class="tabBtn" data-filter="meat">Meat &amp; Fish</li>
+                <li class="tabBtn" data-filter="all">View All</li>
+            </ul>
+            <div class="productGrid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <!-- BANNERS -->
+    <section class="banners">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a href="shop.html" class="bannerImg"><img src="./assets/images/banner1.png" alt="Milk"></a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="shop.html" class="bannerImg"><img src="./assets/images/banner2.png" alt="Drink"></a>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <a href="shop.html" class="bannerImg"><img src="./assets/images/banner3.png" alt="Breakfast"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEAL OF THE MONTH -->
+    <section class="deal">
+        <div class="container">
+            <div class="dealInner">
+                <img src="./assets/images/deal-veg.png" alt="Vegetables" class="dealLeft">
+                <div class="dealText">
+                    <small>BEST DEALS</small>
+                    <h2>Our Special Products <br>Deal of the Month</h2>
+                    <div class="timer">
+                        <div><b id="days">00</b><span>DAYS</span></div>
+                        <i>:</i>
+                        <div><b id="hours">00</b><span>HOURS</span></div>
+                        <i>:</i>
+                        <div><b id="mins">00</b><span>MINS</span></div>
+                        <i>:</i>
+                        <div><b id="secs">00</b><span>SECS</span></div>
+                    </div>
+                    <a href="shop.html" class="btnGreen">Shop now <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <img src="./assets/images/deal-man.png" alt="Farmer" class="dealRight">
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="secTitle">Featured Products</h2>
+            <div class="featuredGrid" id="featuredGrid"></div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial">
+        <div class="container">
+            <h2 class="secTitle">What our Clients Says</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="reviewBox">
+                        <i class="bi bi-quote"></i>
+                        <p>Aenean vel nisl eget eros consectetur vestibulum vel id eget. Aliquam feugiat massa dui, sed sagittis diam sit amet ante sodales semper. Aliquam commodo lorem laoreet ultricies elit.</p>
+                    </div>
+                    <div class="reviewer">
+                        <img src="./assets/images/client1.png" alt="">
+                        <h6>Jenny Wilson</h6><span>Customer</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="reviewBox">
+                        <i class="bi bi-quote"></i>
+                        <p>Proin sed neque nec tellus malesuada ultrices eget a justo. Nullam a nibh faucibus, semper risus ac, ultricies est. Maecenas eget purus in enim imperdiet dapibus in ac mi. Fusce faucibus lacus felis.</p>
+                    </div>
+                    <div class="reviewer">
+                        <img src="./assets/images/client2.png" alt="">
+                        <h6>Guy Hawkins</h6><span>Customer</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="reviewBox">
+                        <i class="bi bi-quote"></i>
+                        <p>Nam sed odio ut diam, Mauris sagittis sapien sed convallis cursus. Proin mattis ultrices urna ac eleifend. Cras vel nisi nec lectus sagittis venenatis. Curabitur laoreet leo sed lorem pulvinar.</p>
+                    </div>
+                    <div class="reviewer">
+                        <img src="./assets/images/client3.png" alt="">
+                        <h6>Kathryn Murphy</h6><span>Customer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="video">
+        <div class="container">
+            <div class="videoBox">
+                <button class="playBtn" aria-label="Play video"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST NEWS -->
+    <section class="news">
+        <div class="container">
+            <h2 class="secTitle">Latest News</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="newsCard">
+                        <div class="newsImg"><img src="./assets/images/news1.png" alt=""></div>
+                        <h6>Curabitur porttitor orci eget neque accumsan venenatis.</h6>
+                        <p>Nullam libero ipsum, sed euismod venenatis nibh sed, sodales dictum ex. Etiam nisi augue, malesuada et pretium id, posuere ac turpis.</p>
+                        <a href="#">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="newsCard">
+                        <div class="newsImg"><img src="./assets/images/news2.png" alt=""></div>
+                        <h6>Curabitur porttitor orci eget neque accumsan venenatis.</h6>
+                        <p>Amet imperdiet mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+                        <a href="#">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="newsCard">
+                        <div class="newsImg"><img src="./assets/images/news3.png" alt=""></div>
+                        <h6>Curabitur porttitor orci eget neque accumsan venenatis.</h6>
+                        <p>Amet imperdiet mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+                        <a href="#">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+<!-- MAIN PART END -->
+
+
+<!-- FOOTER PART START -->
+<footer>
+    <div class="newsletter">
+        <div class="container">
+            <div class="newsletterInner">
+                <a href="index.html" class="logo"><span class="logoIcon"><i class="bi bi-flower1"></i></span><span class="logoText">Ecobazar</span></a>
+                <div>
+                    <h6>Subcribe our Newsletter</h6>
+                    <p>Pellentesque eu nibh eget mauris congue mattis matt.</p>
+                </div>
+                <form class="subForm" id="subForm">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="footerMain">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h6>About Shopery</h6>
+                    <p class="aboutText">Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis dui, eget bibendum magna congue nec.</p>
+                    <p class="contactLine"><span>(219) 555-0114</span> or <span>Proxy@gmail.com</span></p>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6>My Account</h6>
+                    <ul><li><a href="#">My Account</a></li><li><a href="#">Order History</a></li><li><a href="checkout.html">Shoping Cart</a></li><li><a href="#">Wishlist</a></li><li><a href="#">Settings</a></li></ul>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6>Helps</h6>
+                    <ul><li><a href="#">Contact</a></li><li><a href="#">Faqs</a></li><li><a href="#">Terms &amp; Condition</a></li><li><a href="#">Privacy Policy</a></li></ul>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6>Proxy</h6>
+                    <ul><li><a href="#">About</a></li><li><a href="shop.html">Shop</a></li><li><a href="#">Product</a></li><li><a href="#">Products Details</a></li><li><a href="#">Track Order</a></li></ul>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6>Instagram</h6>
+                    <div class="instaGrid">
+                        <img src="./assets/images/insta1.png" alt=""><img src="./assets/images/insta2.png" alt="">
+                        <img src="./assets/images/insta3.png" alt=""><img src="./assets/images/insta4.png" alt="">
+                        <img src="./assets/images/insta5.png" alt=""><img src="./assets/images/insta6.png" alt="">
+                        <img src="./assets/images/insta7.png" alt=""><img src="./assets/images/insta8.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="footerBottom">
+                <div class="socials">
+                    <a href="#" class="active"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-pinterest"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                </div>
+                <p>Shopery eCommerce © 2021. All Rights Reserved</p>
+                <div class="payments">
+                    <span>Apple Pay</span><span>VISA</span><span>discover</span><span>mastercard</span><span>Secure Payment</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- FOOTER PART END -->
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/cart.js"></script>
+<script src="./assets/js/app.js"></script>
+
+</body>
+
+</html>
